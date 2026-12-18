@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tesla — מעבדת אלקטרוניקה</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <span class="brand-name">tesla</span>
+      <span class="brand-badge" data-i18n="subtitle">מעבדת אלקטרוניקה</span>
+    </div>
+
+    <div class="top-actions">
+      <button id="btn-sound" class="icon-btn" title="Sound" aria-label="Toggle Sound">🔊</button>
+      <button id="btn-lang" class="pill-btn">English</button>
+      <button id="btn-share" class="primary-btn"><span data-i18n="shareBtn">שלח לחבר</span></button>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="tabs" id="sim-tabs">
+      <button class="tab active" data-sim="sim1" data-color="blue"><span class="tab-dot blue"></span><span data-i18n="tabSim1">חוק אוהם ומחלק מתח</span></button>
+      <button class="tab" data-sim="sim2" data-color="green"><span class="tab-dot green"></span><span data-i18n="tabSim2">מעגל RC</span></button>
+      <button class="tab" data-sim="sim3" data-color="purple"><span class="tab-dot purple"></span><span data-i18n="tabSim3">מסנן RC</span></button>
+      <button class="tab" data-sim="sim4" data-color="orange"><span class="tab-dot orange"></span><span data-i18n="tabSim4">יישור וסינון</span></button>
+      <button class="tab" data-sim="sim5" data-color="pink"><span class="tab-dot pink"></span><span data-i18n="tabSim5">מייצב זנר</span></button>
+      <button class="tab" data-sim="sim6" data-color="cyan"><span class="tab-dot cyan"></span><span data-i18n="tabSim6">טרנזיסטור BJT</span></button>
+      <button class="tab" data-sim="sim7" data-color="indigo"><span class="tab-dot indigo"></span><span data-i18n="tabSim7">מגבר שרת</span></button>
+      <button class="tab" data-sim="sim8" data-color="red"><span class="tab-dot red"></span><span data-i18n="tabSim8">מתנד 555</span></button>
+      <button class="tab" data-sim="sim9" data-color="teal"><span class="tab-dot teal"></span><span data-i18n="tabSim9">תהודה RLC</span></button>
+      <button class="tab" data-sim="sim10" data-color="gold"><span class="tab-dot gold"></span><span data-i18n="tabSim10">אפנון PWM</span></button>
+    </nav>
+
+    <section class="workspace">
+      <div class="card canvas-card">
+        <div class="card-header">
+          <h2 id="sim-title" data-i18n="tabSim1">חוק אוהם ומחלק מתח</h2>
+          <div class="sim-controls-top">
+            <button id="btn-play" class="action-btn play" data-i18n="btnPlay">▶ הפעל</button>
+            <button id="btn-reset" class="action-btn reset" data-i18n="btnReset">↺ איפוס</button>
+          </div>
+        </div>
+        <div class="canvas-wrapper">
+          <canvas id="sim-canvas" width="800" height="440"></canvas>
+        </div>
+        <div class="metrics-bar" id="metrics-bar"></div>
+      </div>
+
+      <aside class="card controls-card">
+        <div class="card-header">
+          <h3 data-i18n="paramsTitle">פרמטרים לניסוי</h3>
+        </div>
+        <div id="presets-bar" class="presets-bar"></div>
+        <div id="controls-panel" class="controls-list"></div>
+        <div class="formula-box" id="formula-box"></div>
+      </aside>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <footer class="footer">
+    <span><strong>tgsofts</strong></span>
+    <span class="sep">•</span>
+    <a href="tel:0525914007">0525914007</a>
+    <span class="sep">•</span>
+    <a href="mailto:tziongvili@gmail.com">tziongvili@gmail.com</a>
+    <span class="sep">•</span>
+    <a class="sister-link" href="https://tgsofts.github.io/helmholtz/" target="_blank" rel="noopener">prev</a>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="sound.js"></script>
+  <script src="sim-1.js"></script>
+  <script src="sim-2.js"></script>
+  <script src="sim-3.js"></script>
+  <script src="sim-4.js"></script>
+  <script src="sim-5.js"></script>
+  <script src="sim-6.js"></script>
+  <script src="sim-7.js"></script>
+  <script src="sim-8.js"></script>
+  <script src="sim-9.js"></script>
+  <script src="sim-10.js"></script>
+  <script src="presets.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
